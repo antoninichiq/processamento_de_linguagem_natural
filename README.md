@@ -43,12 +43,6 @@ O notebook foi feito para rodar no **Google Colab**.
 
 As APIs do Banco Central são abertas, então não precisam de chave.
 
-## Limitações
-
-- As respostas do LLM mudam um pouco a cada execução, então os resumos e as extrações podem não sair iguais.
-- As entidades nomeadas não são conferidas automaticamente, só a taxa Selic é validada com o SGS.
-- Os agentes fazem várias chamadas ao modelo, então podem bater no limite da chave gratuita. Se der erro de limite, é só esperar um pouco e rodar de novo.
-
 ## Referências
 
 - https://docs.langchain.com/oss/python/langchain/overview
